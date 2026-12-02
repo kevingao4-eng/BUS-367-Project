@@ -4,7 +4,6 @@
 
 **Authors:** Chelsea Yang, Kevin Gao, Xueru Tang
 
-*Markdown edition of the original group report, formatted for reading on GitHub.*
 
 ## Part 1: Introduction & Objective
 
