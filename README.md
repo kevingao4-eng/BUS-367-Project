@@ -1,6 +1,4 @@
-# International Portfolio Risk and Return Analysis
 
-## Project Overview
 # International Portfolio Risk and Return Analysis
 
 ## Project Overview
